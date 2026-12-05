@@ -12,9 +12,7 @@ Software Engineering graduate (B.Eng.), currently pursuing an **MSc in Cybersecu
 
 - 🔍 Path: **SOC / Blue Team**
 - 📚 Learning: networking, Linux, web security, log analysis
-- 🧪 Platforms: ...
 - 🏗️ Building: a home lab (in progress)
-- 🎓 Planning: ...
 
 ---
 
@@ -69,9 +67,8 @@ Software engineering · Machine Learning / AI · Cybersecurity
 
 # 📊 GitHub Stats
 
-![](https://github-readme-stats.vercel.app/api?username=Hans226&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Hans226&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Hans226&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+![GitHub stats](./profile/stats.svg)
+![Top languages](./profile/top-langs.svg)
 
 ---
 
