@@ -39,9 +39,9 @@ Aspiring **cybersecurity** specialist with a developer background, learning to b
 
 | Project | Description |
 |---|---|
-| [ctf-writeups](link) | Write-upy z TryHackMe / CTF-ów |
+| [ctf-writeups](link) | Write-upy z TryHackMe / CTF |
 | [home-lab](link) | Mój lab SOC: konfiguracja, ataki, detekcja |
-| [security-tools](link) | Małe narzędzia w Pythonie (np. skaner portów, parser logów) |
+| [security-tools](link) | Małe narzędzia w Pythonie |
 | [learning-notes](link) | Notatki i cheatsheety z nauki |
 
 ---
@@ -56,6 +56,6 @@ Aspiring **cybersecurity** specialist with a developer background, learning to b
 
 # 📫 Contact
 
-- LinkedIn: [link]
-- TryHackMe: [link do profilu]
-- Email: [adres]
+- LinkedIn: ...
+- TryHackMe: ...
+- Email: ...
