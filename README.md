@@ -65,13 +65,6 @@ Software engineering · Machine Learning / AI · Cybersecurity
 
 ---
 
-# 📊 GitHub Stats
-
-![GitHub stats](./profile/stats.svg)
-![Top languages](./profile/top-langs.svg)
-
----
-
 # 📫 Contact
 
 - LinkedIn: ...
