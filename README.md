@@ -6,10 +6,10 @@ Aspiring **cybersecurity** specialist with a developer background, learning to b
 
 # 🎯 Current Focus
 
-- 🔍 Path: **[SOC / Blue Team | Pentesting | AppSec]** (wybierz jedno)
+- 🔍 Path: **SOC / Blue Team**
 - 📚 Learning: networking, Linux, web security, log analysis
-- 🧪 Platforms: TryHackMe, PortSwigger Web Security Academy, [HTB / CyberDefenders]
-- 🏗️ Building: a home lab ([Wazuh / Splunk / ELK] + VMs)
+- 🧪 Platforms: ...
+- 🏗️ Building: a home lab (in progress)
 - 🎓 Planning: [Security+ / eJPT / BTL1 / SC-900]
 
 ---
