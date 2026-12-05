@@ -1,6 +1,5 @@
 # 🛡️ Hi, I'm Hans
 
-💀 I hide my face, but not my methods 💀<br>
 Aspiring **cybersecurity** specialist with a developer background, learning to break things in order to secure them.
 
 ---
