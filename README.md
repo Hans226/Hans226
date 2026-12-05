@@ -10,7 +10,7 @@ Aspiring **cybersecurity** specialist with a developer background, learning to b
 - 📚 Learning: networking, Linux, web security, log analysis
 - 🧪 Platforms: ...
 - 🏗️ Building: a home lab (in progress)
-- 🎓 Planning: [Security+ / eJPT / BTL1 / SC-900]
+- 🎓 Planning: ...
 
 ---
 
