@@ -50,7 +50,6 @@ Software Engineering graduate (B.Eng.), currently pursuing an **MSc in Cybersecu
 ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
 ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
 
 ### Systems & Infrastructure
 ![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge&logo=windows&logoColor=white)
@@ -65,17 +64,6 @@ Software Engineering graduate (B.Eng.), currently pursuing an **MSc in Cybersecu
 
 ### Interests
 Software engineering · Machine Learning / AI · Cybersecurity
-
----
-
-# 📂 Featured Projects
-
-| Project | Description |
-|---|---|
-| [ctf-writeups](link) | Write-upy z TryHackMe / CTF |
-| [home-lab](link) | Mój lab SOC: konfiguracja, ataki, detekcja |
-| [security-tools](link) | Małe narzędzia w Pythonie |
-| [learning-notes](link) | Notatki i cheatsheety z nauki |
 
 ---
 
